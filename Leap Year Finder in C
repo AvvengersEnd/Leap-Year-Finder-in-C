@@ -1,0 +1,18 @@
+#include <stdio.h>
+int main(){
+    int year;
+    printf("Enter the year:");
+    scanf("%d",&year);
+    if((year % 4 == 0 && year % 100 !=0 ) || (year % 400 == 0)){ 
+    // LEAP YEAR LOGIC BREAKDOWN:
+    // Part 1: (year % 4 == 0 && year % 100 != 0) ->For Regular leap years. Must divide by 4 AND IT MUST NOT be a century year (like 1900).
+    // OR (||)
+    // Part 2: (year % 400 == 0) -> Century exception. If it IS a century year, it must divide by 400 (like 2000).
+        printf("The year is leap year\n");
+    }
+    else{
+        printf("The year is not leap year");
+    }
+    
+    return 0;
+}
